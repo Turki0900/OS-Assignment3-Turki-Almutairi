@@ -42,7 +42,7 @@
 
 ## 🎥 Video Link
 
-**Video Link**: [Paste your video link here]
+**Video Link**: https://youtu.be/sPUpk_jYVEo
 
 > ⚠️ **WARNING:** The video must be **publicly accessible** ("Anyone with the link can view") on **Google Drive**, **YouTube (Unlisted or Public)** or any other cloud file-sharing system. A private, restricted or broken link counts as a **missing video (-1 mark)**.
 >
@@ -186,7 +186,7 @@
 ### Entry 4 - November 27, 2026, 5:00 PM
 **What I did**:Reviewed the Java code and improved the synchronization comments.
 
-**Details**: Reviewed the three features, checked the verification results, and added comments to explain the mutex lock in Feature 2.
+**Details**:Reviewed the three features, checked the verification results, and added comments to explain the mutex lock in Feature 2.
 
 **Challenges**:Identifying which synchronization comments needed more clarification.
 
@@ -196,30 +196,31 @@
 
 ---
 
-#### Entry 5 - November 27, 2026, 7:40 PM
+### Entry 5 - November 27, 2026, 7:40 PM
 
-*What I did*:Completed the final review and testing of the assignment.
+**What I did**:Completed the final review and testing of the assignment.
 
-*Details*:Tested the program, reviewed the technical answers and reflection questions, and checked the final submission requirements.
+**Details**:Tested the program, reviewed the technical answers and reflection questions, and checked the final submission requirements.
 
-*Challenges*:Making sure all assignment requirements were completed correctly.
+**Challenges**:Making sure all assignment requirements were completed correctly.
 
-*Solution*:Reviewed the final checklist and verified the program output and GitHub commits.
+**Solution**:Reviewed the final checklist and verified the program output and GitHub commits.
 
-*Time spent*:Approximately 1 hour and 40 minutes.
+**Time spent**:Approximately 1 hour and 40 minutes.
 
 ---
 
-### Entry 6 - [Optional - Date and Time]
-**What I did**:
+### Entry 6 - November 28, 2026, 6:10 PM
 
-**Details**:
+*What I did*:Recorded, edited, and uploaded the demonstration video.
 
-**Challenges**:
+*Details*:Explained the three features, demonstrated the final program output, showed the commit history, and added the YouTube video link to MY_WORK.md.
 
-**Solution**:
+*Challenges*:The Run button in VS Code did not work, and the original video was too long.
 
-**Time spent**:
+*Solution*:Used the terminal inside VS Code to run the program, explained the issue in the video, and removed unnecessary parts using Clipchamp.
+
+*Time spent*:2h 15m
 
 ---
 
@@ -227,7 +228,7 @@
 
 > 💡 **TIP:** Fill this in **last**, after all entries are written.
 
-**Total time spent on assignment**: Approximately 6 hours and 50 minutes.
+**Total time spent on assignment**: Approximately 9 hours and 5 minutes.
 
 **Most challenging part**:Replacing busy waiting with a counting semaphore.
 
@@ -404,38 +405,38 @@ A deadlock could happen if a producer holds the mutex while waiting for an empty
 > ⚠️ **WARNING:** Go through every line. Blackboard does not accept submissions after the deadline, which is **November 14, 2026**.
 
 **Repository**
-- [ x] Repository is **PUBLIC** (Settings → Danger Zone → Visibility)
-- [ x] Repository is renamed to `OS-Assignment3-YourFirstName-YourLastName`
-- [ x] GitHub account uses the university email (`@std.psau.edu.sa`)
+- [x] Repository is **PUBLIC** (Settings → Danger Zone → Visibility)
+- [x] Repository is renamed to `OS-Assignment3-YourFirstName-YourLastName`
+- [x] GitHub account uses the university email (`@std.psau.edu.sa`)
 
 **Code**
-- [ x] Student ID is set in `SchedulerSimulationSync.java` (line 304)
-- [x ] My code is based **only** on the starter of this repository (nothing copied from previous assignments)
-- [x ] Code compiles and runs with no errors, and terminates by itself (no `⛔ WATCHDOG`)
-- [ x] Feature 1 (ready queue lock), Feature 2 (statistics locks) and Feature 3 (semaphore, no busy waiting) all work
-- [ x] **The four verification lines are ✔ in 5 consecutive runs**
-- [ x] Every lock is released in a `finally` block
-- [ x] `RaceWindow`, `Config`, the verification block and the watchdog are **unchanged**
-- [ x] Each feature has clear comments
+- [x] Student ID is set in `SchedulerSimulationSync.java` (line 304)
+- [x] My code is based **only** on the starter of this repository (nothing copied from previous assignments)
+- [x] Code compiles and runs with no errors, and terminates by itself (no `⛔ WATCHDOG`)
+- [x] Feature 1 (ready queue lock), Feature 2 (statistics locks) and Feature 3 (semaphore, no busy waiting) all work
+- [x] **The four verification lines are ✔ in 5 consecutive runs**
+- [x] Every lock is released in a `finally` block
+- [x] `RaceWindow`, `Config`, the verification block and the watchdog are **unchanged**
+- [x] Each feature has clear comments
 
 **Commits**
-- [ x] **At least 4 meaningful commits, ideally 7 or more**
-- [ x] **One commit per feature**
-- [ x] Commits are spread over **different dates** (not all in the last hour)
+- [x] **At least 4 meaningful commits, ideally 7 or more**
+- [x] **One commit per feature**
+- [x] Commits are spread over **different dates** (not all in the last hour)
 - [ ] Everything is **pushed** to GitHub
 
 **This file (`MY_WORK.md`)**
-- [ x] Full name and student ID filled in at the top
-- [ ] Development log has **5+ entries** on different dates
-- [ x] Reflection: 4 questions, 5-7 sentences each
-- [ x] Technical answers: 4 questions, 3-5 sentences each, with examples from **your** output (starter output **and** final output pasted in Question 1)
-- [ ] No `[...]` placeholders left
-- [ ] No section headers deleted
+- [x] Full name and student ID filled in at the top
+- [x] Development log has **5+ entries** on different dates
+- [x] Reflection: 4 questions, 5-7 sentences each
+- [x] Technical answers: 4 questions, 3-5 sentences each, with examples from **your** output (starter output **and** final output pasted in Question 1)
+- [x] No `[...]` placeholders left
+- [x] No section headers deleted
 
 **Video**
-- [ ] 2-3 minutes long, named `StudentID_Assignment3_Demo.mp4`
-- [ ] Shows your name, ID, repository, 3 features (and your lock granularity choice), IDE execution with the verification block, one synchronization concept, and commit history
-- [ ] Link is **public** (tested in an incognito window) and pasted in the **Video Link** section above
+- [x] 2-3 minutes long, named `StudentID_Assignment3_Demo.mp4`
+- [x] Shows your name, ID, repository, 3 features (and your lock granularity choice), IDE execution with the verification block, one synchronization concept, and commit history
+- [x] Link is **public** (tested in an incognito window) and pasted in the **Video Link** section above
 
 **Blackboard**
 - [ ] Submit **only** the link to your public GitHub repository
