@@ -423,7 +423,7 @@ A deadlock could happen if a producer holds the mutex while waiting for an empty
 - [x] **At least 4 meaningful commits, ideally 7 or more**
 - [x] **One commit per feature**
 - [x] Commits are spread over **different dates** (not all in the last hour)
-- [ ] Everything is **pushed** to GitHub
+- [x] Everything is **pushed** to GitHub
 
 **This file (`MY_WORK.md`)**
 - [x] Full name and student ID filled in at the top
